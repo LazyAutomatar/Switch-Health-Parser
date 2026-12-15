@@ -1,0 +1,13 @@
+﻿{
+    "version":  "2.3.0",
+    "tag":  "v2.3.0",
+    "title":  "Switch Health Parser v2.3.0",
+    "releaseUrl":  "https://github.com/LazyAutomatar/Switch-Health-Parser/releases/tag/v2.3.0",
+    "downloadUrl":  "https://github.com/LazyAutomatar/Switch-Health-Parser/releases/download/v2.3.0/SwitchHealthParser_Setup.exe",
+    "assetName":  "SwitchHealthParser_Setup_v2.3.0.exe",
+    "sha256":  "c08b173b2f66509657b6c47b60e8396309b9b4604b8a75f3559a94e0591e72c4",
+    "sizeBytes":  46755777,
+    "fileSizeBytes":  46755777,
+    "publishedAt":  "2026-12-07T04:58:33Z",
+    "releaseNotes":  "### Added\n- **Unified Cross-Platform Desktop Workspace**: Full multi-page Fluent desktop experience across Windows, macOS, and Linux featuring Dashboard, Assessments, Diagnostics, Credentials, Settings, and About \u0026 System views.\n- **Encrypted Credential Vault \u0026 SSH Failover**: Portable AES-256-GCM + PBKDF2-SHA256 credential vault with 12-character master password protection, quick session presets, automatic vault failover on SSH login rejection, and keyboard-interactive SSH authentication support.\n- **Automatic Background Update Check \u0026 Hardened Installer**: Checks for new releases automatically on startup, displays a title-bar Update pill when an update is ready, verifies HTTPS release origin, SHA-256 checksums, and Windows PE headers, and launches silent upgrades with automatic relaunch.\n- **3-Way Theme Sync \u0026 High-DPI Scaling**: Synchronized System Default, Dark, and Light theme switching across the title bar, Settings, and OS theme events, paired with automatic DPI compensation (`Ctrl +`, `Ctrl -`, `Ctrl 0`, and header zoom controls).\n- **4-Card About \u0026 System View**: Displays build metadata, inline update review with release notes, developer and Buy Me a Coffee links, and expandable offline changelog history.\n\n### Security\n- **Automatic Secret Redaction \u0026 Read-Only Guard**: Redacts Type 0/5/7/8/9 passwords, enable secrets, SNMP communities, and TACACS+/RADIUS keys from finding snippets and exported diagnostics, while enforcing a strict read-only command guard (`show`, `dir`, `terminal length 0`) on live SSH sessions.\n- **Terminal Capture Sanitization**: Strips ANSI escape sequences, backspace control codes, and residual paging prompts during both live SSH capture and offline log ingestion.\n\n---"
+}
