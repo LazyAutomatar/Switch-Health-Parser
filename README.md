@@ -2,6 +2,8 @@
 
 # Switch Health Parser
 
+**The downloads are being renewed and come back with the next version.**
+
 Audit Cisco IOS and IOS-XE switches from saved CLI captures or read-only SSH sessions. Score six operational health domains, inspect CIS/STIG security and hardware findings against raw command evidence, and export PDF, CSV, and JSON reports for network engineering teams.
 
 [![Version](https://img.shields.io/badge/version-2.4.0-0078D4.svg)](CHANGELOG.md)
