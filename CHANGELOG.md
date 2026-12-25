@@ -7,6 +7,24 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [2.4.0] - 2026-12-25
+
+### Added
+- **Linux downloads**: The first public release with Linux files (x64 and ARM64). Earlier releases contained Windows files only.
+- **Linux install without root**: `./install.sh` installs for the current user, adds a menu entry and the command `switchhealthparser`. Run it again from a newer archive to update; `uninstall.sh` removes the program and keeps saved credentials and logs. `sudo ./install.sh --system` installs for all users.
+
+### Changed
+- **New logo**: The window, the menu entry, the installer and the About page show a new logo.
+- **Menu button in the title bar**: The button that folds the navigation menu now sits in the title bar, so the empty strip above the menu is gone.
+- **Live SSH sessions**: The program looks for the switch prompt only at the end of an answer instead of reading the whole answer again for every new piece. Prompts and `--More--` markers that arrive in two pieces are recognized.
+- **Audit rules**: Search patterns used for every line of a capture are prepared once instead of each time.
+
+### Fixed
+- **SNMP community names in reports**: Findings about SNMP communities showed the community name, so it stood in the PDF, CSV and JSON reports and on the Diagnostics page. Findings now say which community it is by its position in the running configuration. The JSON report also masks the names in the captured command output, including `snmp-server host` lines. The well-known defaults `public` and `private` are still named.
+- **Zoomed window**: At some zoom levels a scroll bar appeared at the bottom although nothing was cut off.
+
+---
+
 ## [2.3.0] - 2026-12-07
 
 ### Added
