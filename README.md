@@ -2,13 +2,11 @@
 
 # Switch Health Parser
 
-**The downloads are being renewed and come back with the next version.**
-
 Audit Cisco IOS and IOS-XE switches from saved CLI captures or read-only SSH sessions. Score six operational health domains, inspect CIS/STIG security and hardware findings against raw command evidence, and export PDF, CSV, and JSON reports for network engineering teams.
 
-[![Version](https://img.shields.io/badge/version-2.4.0-0078D4.svg)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-2.4.1-0078D4.svg)](CHANGELOG.md)
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux-555555.svg)](#download)
-[![Runtime](https://img.shields.io/badge/.NET-8.0-512BD4.svg)](https://dotnet.microsoft.com/)
+[![Runtime](https://img.shields.io/badge/.NET-10.0-512BD4.svg)](https://dotnet.microsoft.com/)
 [![License](https://img.shields.io/badge/license-Freeware%20EULA-brightgreen.svg)](EULA.txt)
 [![Developer](https://img.shields.io/badge/developer-Yash%20Nalawde-blue.svg)](#support-and-license)
 
@@ -40,10 +38,10 @@ Audit Cisco IOS and IOS-XE switches from saved CLI captures or read-only SSH ses
 </details>
 
 > [!NOTE]
-> **What's New in v2.4.0** (25 December 2026)
-> - **First Linux version on this page:** earlier releases had Windows files only. It installs with one command, without root.
-> - **Menu button in the title bar:** the empty strip above the navigation menu is gone.
-> - **Less work on large outputs:** live SSH sessions look for the switch prompt only at the end of the answer, and the audit rules prepare their search patterns once.
+> **What's New in v2.4.1** (25 December 2026)
+> - **New terms:** installing this update means you agree to the new [terms](EULA.txt). Every package now carries them, together with the licences of the parts made by others.
+> - **.NET 10:** the program runs on .NET 10, which is packed inside.
+> - **Unused fonts removed:** six Microsoft fonts and two sample fonts came with the PDF part. PDF reports look the same.
 > - [View complete release history in the Changelog](CHANGELOG.md)
 
 ---
@@ -52,19 +50,21 @@ Audit Cisco IOS and IOS-XE switches from saved CLI captures or read-only SSH ses
 
 ## Download
 
-All packages bring the .NET 8 runtime with them; nothing else has to be installed.
+All packages bring the .NET 10 runtime with them; nothing else has to be installed.
+
+By downloading or using Switch Health Parser you agree to its [terms](EULA.txt). Licences of the parts made by others are in [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
 
 | Platform | Architecture | Package | How to Start |
 | :--- | :--- | :--- | :--- |
-| **Windows** | x64 (Installer) | [`SwitchHealthParser_Setup.exe`](https://github.com/LazyAutomatar/Switch-Health-Parser/releases/download/v2.4.0/SwitchHealthParser_Setup.exe) | Run the setup wizard; launch **Switch Health Parser** from Start or Desktop. |
-| **Windows** | x64 (Portable) | [`SwitchHealthParser-win-x64.zip`](https://github.com/LazyAutomatar/Switch-Health-Parser/releases/download/v2.4.0/SwitchHealthParser-win-x64.zip) | Extract the ZIP and run `SwitchHealthParser.exe`. |
-| **Linux** | x64 | [`SwitchHealthParser-linux-x64.tar.gz`](https://github.com/LazyAutomatar/Switch-Health-Parser/releases/download/v2.4.0/SwitchHealthParser-linux-x64.tar.gz) | Extract and run `./install.sh` (see below). |
-| **Linux** | ARM64 | [`SwitchHealthParser-linux-arm64.tar.gz`](https://github.com/LazyAutomatar/Switch-Health-Parser/releases/download/v2.4.0/SwitchHealthParser-linux-arm64.tar.gz) | Extract and run `./install.sh`. Built the same way, not yet tried on an ARM computer. |
+| **Windows** | x64 (Installer) | [`SwitchHealthParser_Setup.exe`](https://github.com/LazyAutomatar/Switch-Health-Parser/releases/download/v2.4.1/SwitchHealthParser_Setup.exe) | Run the setup wizard; launch **Switch Health Parser** from Start or Desktop. |
+| **Windows** | x64 (Portable) | [`SwitchHealthParser-win-x64.zip`](https://github.com/LazyAutomatar/Switch-Health-Parser/releases/download/v2.4.1/SwitchHealthParser-win-x64.zip) | Extract the ZIP and run `SwitchHealthParser.exe`. |
+| **Linux** | x64 | [`SwitchHealthParser-linux-x64.tar.gz`](https://github.com/LazyAutomatar/Switch-Health-Parser/releases/download/v2.4.1/SwitchHealthParser-linux-x64.tar.gz) | Extract and run `./install.sh` (see below). |
+| **Linux** | ARM64 | [`SwitchHealthParser-linux-arm64.tar.gz`](https://github.com/LazyAutomatar/Switch-Health-Parser/releases/download/v2.4.1/SwitchHealthParser-linux-arm64.tar.gz) | Extract and run `./install.sh`. Built the same way, not yet tried on an ARM computer. |
 
 > [!IMPORTANT]
-> **Linux is new in v2.4.0.** Releases up to v2.3.0 contain Windows files only. There is no macOS download at the moment.
+> There is no macOS download at the moment.
 >
-> The Windows files of v2.4.0 are not signed with the usual certificate, so Windows may show an "unknown publisher" warning. `update_manifest.json` in the release holds the SHA-256 checksum of the installer.
+> The Windows files of v2.4.1 are not signed with the usual certificate, so Windows may show an "unknown publisher" warning. `update_manifest.json` in the release holds the SHA-256 checksum of the installer.
 
 [Browse all releases](https://github.com/LazyAutomatar/Switch-Health-Parser/releases)
 

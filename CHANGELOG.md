@@ -7,6 +7,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [2.4.1] - 2026-12-25
+
+Installing this update means you agree to the new terms: https://github.com/LazyAutomatar/Switch-Health-Parser/blob/main/EULA.txt
+
+### Changed
+- **Terms for Microsoft .NET**: `EULA.txt` has a new section 8 about third-party parts and the Microsoft files in the Windows version. Every package now carries `EULA.txt` and `THIRD-PARTY-NOTICES.txt`, and the Windows ZIP starts with the terms.
+- **.NET 10**: The program runs on .NET 10, which is still packed inside. Nothing else has to be installed.
+
+### Removed
+- **Unused fonts**: The PDF part brought six Microsoft Segoe WP fonts and two sample fonts along that the program never used. They are no longer in any package. PDF reports look the same.
+- **Single `SwitchHealthParser.exe` download**: Windows is offered as an installer and as a ZIP, because a single file cannot carry the terms.
+
+---
+
 ## [2.4.0] - 2026-12-25
 
 ### Added

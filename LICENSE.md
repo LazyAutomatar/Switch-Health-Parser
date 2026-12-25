@@ -12,6 +12,8 @@ Permission is hereby granted, free of charge, to any person or organization obta
 * **Redistribution & Resale:** You may redistribute unmodified official binary releases of the Software free of charge. You may NOT sell, rent, lease, sublicense, or charge a fee for the Software or any portion thereof without prior written consent from the author.
 * **Branding & Integrity:** You may not modify, remove, or obscure any proprietary notices, labels, or branding from the Software or its generated reports.
 
+For third-party parts and Microsoft .NET, the section with that name in EULA.txt applies.
+
 ### 3. Read-Only Safety & Telemetry
 Switch Health Parser is engineered strictly as a non-invasive, read-only audit tool. The author and contributors are not responsible for any network anomalies, outages, or misinterpretations arising from user interaction, log parsing, or third-party device behavior.
 
